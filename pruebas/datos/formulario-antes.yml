@@ -1,0 +1,11 @@
+- main:
+  - heading "Nueva recogida" [level=1]
+  - text: Fecha de recogida (dd/mm/aaaa)
+  - textbox "Fecha de recogida (dd/mm/aaaa)":
+    - /placeholder: 05/01/2026
+  - text: Bultos
+  - spinbutton "Bultos": "1"
+  - textbox
+  - button:
+    - img
+  - text: Solicitar recogida

@@ -1,0 +1,8 @@
+{
+  "direcciones": ["http://127.0.0.1:8931"],
+  "acciones": ["leer_envio"],
+  "descargas": false,
+  "sesion": "nueva",
+  "pasos": 8,
+  "segundos": 6
+}

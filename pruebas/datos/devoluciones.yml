@@ -1,0 +1,20 @@
+- main:
+  - heading "Recogidas pendientes" [level=1]
+  - table "Solicitudes de recogida de devoluciones":
+    - caption: Solicitudes de recogida de devoluciones
+    - rowgroup:
+      - row "Envío Motivo Acción":
+        - columnheader "Envío"
+        - columnheader "Motivo"
+        - columnheader "Acción"
+    - rowgroup:
+      - row "BR-24077 Cambio de talla Solicitar":
+        - cell "BR-24077"
+        - cell "Cambio de talla"
+        - cell "Solicitar":
+          - button "Solicitar"
+      - row "BR-24102 Devolución por daño Solicitar":
+        - cell "BR-24102"
+        - cell "Devolución por daño"
+        - cell "Solicitar":
+          - button "Solicitar"

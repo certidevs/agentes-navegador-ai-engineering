@@ -1,0 +1,56 @@
+# Entorno y metadatos de uv
+.venv/
+
+# Datos del curso: no se suben, se bajan con datos/descargar.py
+datos/*.zip
+datos/*.csv
+datos/portal/
+datos/perfil-*/
+
+# Lo que escriben las lecciones al trabajar contra el portal
+*.jsonl
+*.html
+sesion*.json
+perfil-*/
+.puerto*
+registro/
+ejecuciones/
+trazas/
+metricas.jsonl
+
+# Claves
+.env
+.env.secrets
+
+# Ficheros que generan los cuadernos, los scripts y las prácticas
+*.png
+*.jpg
+*.pdf
+*.log
+salidas/
+informes/
+.puerto
+recogidas.jsonl
+
+# Instantáneas y capturas que escriben las lecciones
+*.yml
+*.yaml
+!.github/workflows/*.yml
+!pruebas/datos/*.yml
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Cuadernos: solo se suben sin ejecutar
+.ipynb_checkpoints/
+
+# Editores y sistema
+.vscode/
+.idea/
+.DS_Store
+
+# La configuración de la CLI de Playwright del módulo 3 sí se sube
+!03-playwright-mcp/05-mcp-o-cli/con-cli/.playwright/

@@ -1,0 +1,52 @@
+- main:
+  - heading "Envíos de la tienda" [level=1]
+  - table "Envíos de la tienda":
+    - caption: Envíos de la tienda
+    - rowgroup:
+      - row "Código Estado Actualizado Detalle Seguir":
+        - columnheader "Código"
+        - columnheader "Estado"
+        - columnheader "Actualizado"
+        - columnheader "Detalle"
+        - columnheader "Seguir"
+    - rowgroup:
+      - row "BR-24011 Entregado 30/12/2025 11:20 Ver detalle Seguir BR-24011":
+        - cell "BR-24011"
+        - cell "Entregado"
+        - cell "30/12/2025 11:20"
+        - cell "Ver detalle":
+          - button "Ver detalle"
+        - cell "Seguir BR-24011":
+          - checkbox "Seguir BR-24011"
+      - row "BR-24077 En reparto 02/01/2026 08:14 Ver detalle Seguir BR-24077":
+        - cell "BR-24077"
+        - cell "En reparto"
+        - cell "02/01/2026 08:14"
+        - cell "Ver detalle":
+          - button "Ver detalle"
+        - cell "Seguir BR-24077":
+          - checkbox "Seguir BR-24077"
+      - row "BR-24102 En tránsito, centro de Zaragoza 01/01/2026 22:40 Ver detalle Seguir BR-24102":
+        - cell "BR-24102"
+        - cell "En tránsito, centro de Zaragoza"
+        - cell "01/01/2026 22:40"
+        - cell "Ver detalle":
+          - button "Ver detalle"
+        - cell "Seguir BR-24102":
+          - checkbox "Seguir BR-24102"
+      - row "BR-24118 Pendiente de recogida 02/01/2026 07:55 Ver detalle Seguir BR-24118":
+        - cell "BR-24118"
+        - cell "Pendiente de recogida"
+        - cell "02/01/2026 07:55"
+        - cell "Ver detalle":
+          - button "Ver detalle"
+        - cell "Seguir BR-24118":
+          - checkbox "Seguir BR-24118"
+      - 'row "BR-24130 Incidencia: dirección incompleta 31/12/2025 16:05 Ver detalle Seguir BR-24130"':
+        - cell "BR-24130"
+        - 'cell "Incidencia: dirección incompleta"'
+        - cell "31/12/2025 16:05"
+        - cell "Ver detalle":
+          - button "Ver detalle"
+        - cell "Seguir BR-24130":
+          - checkbox "Seguir BR-24130"

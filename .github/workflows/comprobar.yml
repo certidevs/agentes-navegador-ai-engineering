@@ -1,0 +1,37 @@
+name: comprobar
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  comprobar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Instalar uv
+        uses: astral-sh/setup-uv@v10.4.2
+
+      - name: Instalar las bibliotecas
+        run: uv sync --locked --group comprobacion
+
+      - name: Instalar el navegador de las pruebas
+        run: uv run playwright install --with-deps chromium
+
+      - name: Descargar el portal de práctica
+        run: uv run python datos/descargar.py
+
+      - name: Ejecutar las pruebas
+        run: uv run --group comprobacion pytest -q
+
+      # Los cuadernos llaman a un modelo y a un navegador: aquí no se ejecutan,
+      # porque gastarían saldo en cada pasada. Se comprueba que su código compila.
+      - name: Comprobar que los cuadernos compilan
+        run: |
+          while IFS= read -r cuaderno; do
+            echo "::group::$cuaderno"
+            uv run --group comprobacion jupyter nbconvert --to script --stdout "$cuaderno" > /dev/null
+            echo "::endgroup::"
+          done < <(find . -name '*.ipynb' -not -path './.venv/*' -not -path '*/.ipynb_checkpoints/*' | sort)

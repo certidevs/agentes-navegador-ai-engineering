@@ -1,0 +1,14 @@
+model = "gpt-6-luna"
+approval_policy = "never"
+sandbox_mode = "read-only"
+web_search = "disabled"
+
+[features]
+shell_tool = false
+
+[mcp_servers.playwright]
+command = "npx"
+args = ["-y", "@playwright/mcp@latest", "--browser", "chromium", "--headless", "--isolated"]
+default_tools_approval_mode = "approve"
+startup_timeout_sec = 60
+required = true

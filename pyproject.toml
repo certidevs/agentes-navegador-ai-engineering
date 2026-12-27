@@ -1,0 +1,28 @@
+[project]
+name = "agentes-navegador-ai-engineering"
+version = "0.1.0"
+description = "Código, datos y prácticas del curso de agentes de navegador"
+requires-python = ">=3.12"
+dependencies = [
+    "browser-use",
+    "duckdb",
+    "ipykernel",
+    "mcp",
+    "openai",
+    "playwright",
+    "python-dotenv",
+]
+
+[dependency-groups]
+comprobacion = [
+    "nbconvert",
+    "nbformat",
+    "pytest",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["pruebas"]
+
+[tool.uv]
+# El repositorio no se instala como paquete: cada carpeta de lección se ejecuta tal cual.
+package = false
